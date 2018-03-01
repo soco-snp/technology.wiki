@@ -1,4 +1,8 @@
 P2P Foundation http://wiki.p2pfoundation.net/
+https://www.toptal.com/bitcoin/cryptocurrency-for-dummies-bitcoin-and-beyond
+
+Cryptocurrency for Dummies: Bitcoin and Beyond
+
 
 P2P Foundations http://wiki.p2pfoundation.net/
 US Government Lab Looks to Blockchain for P2P Energy
