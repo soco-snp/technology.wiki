@@ -1,5 +1,7 @@
 BLOCKCHAIN 3.0 – THE ENTERPRISE BLOCKCHAIN
 https://www.bbntimes.com/en/technology/blockchain-3-0-the-enterprise-blockchain
+https://nulltx.com/what-is-blockchain-3-0/
+https://www.bitprime.co.nz/blockchain-3-0-future-technology/
 
 A Complete Anonymous Group Key Agreement Protocol
 http://ieeexplore.ieee.org/document/5480890/
